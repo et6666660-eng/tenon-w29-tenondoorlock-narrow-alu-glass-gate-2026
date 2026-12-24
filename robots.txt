@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w29-tenondoorlock-narrow-alu-glass-gate-2026/sitemap.xml
